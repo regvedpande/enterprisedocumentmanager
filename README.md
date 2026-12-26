@@ -1,8 +1,21 @@
+![Document Manager — DOCUMENT WORKFLOWS](docs/portfolio/cover.svg)
+
 # Enterprise Document Manager
 
-**Java · Spring Boot · PostgreSQL**
+`Java` &nbsp; `Spring Boot` &nbsp; `PostgreSQL`
 
 A document-management project exploring uploads, metadata search, access permissions, download workflows and server-rendered views.
+
+[Explore the source](#explore-the-source) · [Local development](#local-development) · [Portfolio](https://github.com/regvedpande)
+
+---
+
+## At a glance
+
+| Backend showcase | What to explore |
+| :--- | :--- |
+| **Document metadata** | Upload and download |
+| **Permission model** | See the implementation and project-specific notes below. |
 
 ## Explore the source
 
@@ -21,4 +34,6 @@ cd document-management
 
 Configure a development PostgreSQL database and security settings locally. Test access checks with synthetic files; not a production security certification.
 
-[Back to engineering portfolio](https://github.com/regvedpande)
+---
+
+<sub>Regved Pande · [Engineering portfolio](https://github.com/regvedpande)</sub>
